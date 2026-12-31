@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you cite concepts, equations, or falsifiable propositions from this work, please cite it using the metadata below (use permanent §Chapter.Section or [Def./Eq./Prop.] identifiers for exact coordinates)."
+type: book
+title: "公地主权主义：AI时代的马克思主义与万年生产力定调总论 (Sovereign Commonism: Post-Labor-Time Political Economy and the Ten-Millennium Governance of Meta-Productivity)"
+authors:
+  - family-names: "Su"
+    given-names: "Xiaoping"
+    alias: "苏小平"
+version: "1.0.0"
+date-released: "2026-12-31"
+license: CC-BY-4.0
+keywords:
+  - "Sovereign Commonism"
+  - "公地主权主义"
+  - "Meta-Productivity"
+  - "General Intellect"
+  - "Post-Labor-Time Political Economy"
+  - "Accountable Intent"
+  - "Universal Basic Dividend"
+  - "Sovereign Agent"
+  - "Digital Domestication Trap"
+abstract: "As physical energy is directly transmuted into computable general cognition via foundation models and coupled with embodied actuators to manipulate matter, human civilization crosses a ten-millennium threshold into the Meta-Productive Loop (Energy E -> Intelligence I -> Matter Manipulation M)—the first production paradigm capable of closing the cognitive-physical loop without real-time human bodily presence. This shift fractures two foundational premises of industrial political economy: first, automation expands from muscular substitution to the full enclosure of humanity's accumulated symbolic knowledge and tacit physical dexterity (General Intellect), eroding the white-collar occupational retreat ladder; second, spatial atomization and de-laborization neutralize traditional shop-floor strike leverage, exposing the majority to the Digital Domestication Trap—a regime of propertyless subsistence handouts (UBI) paired with algorithmic dopamine pacification. Grounded in four universal invariants—thermodynamic dissipation limits, evolutionary diversity and negative-feedback resilience, game-theoretic incentive compatibility, and the ontological divide between reversible silicon computation and irreversible mortal life—this work synthesizes six civilizational traditions to formulate Sovereign Commonism. Its four core theoretical contributions are: (1) formalizing the directional multiplier paradigm F(E_t -> I_t -> M_t) x D_t governed by a strict lexical three-tier value priority; (2) deriving the Post-Labor-Time Four-Factor Value Equation W = Phi(C, E, Delta X, A), integrating the General Intellect Commons (C), Planetary Clean Energy and Ecological Quotas (E), Open-World Living Interaction and Entrepreneurial Trial-and-Error (Delta X), and Human Accountable Intent (A) under a dual-track Universal Basic Dividend (UBD) + market risk-premium property regime; (3) identifying a post-strike three-pronged leverage mechanism—living-data commons trusts against open-world model autophagy, protocolized flash migration via fiduciary Sovereign Agents, and sovereign power-grid gateway licensing with Commons Border Adjustment Dividends (CBAD); and (4) instituting four-pole compute constitutionalism, protocol-embedded ecological circuit breakers, mandatory natural-person accountability anchoring, and Median Quality Disposable Time (MQDT) as the primary metric of post-subsistence human flourishing."
+preferred-citation:
+  type: article
+  title: "公地主权主义：后工时政治经济学与元生产力定调论 (Sovereign Commonism: Post-Labor-Time Political Economy and the Directional Governance of Meta-Productivity)"
+  authors:
+    - family-names: "Su"
+      given-names: "Xiaoping"
+  year: 2026
+  month: 12
+  notes: "Open-Access Working Paper & 111-Page Monograph (CC BY 4.0). JEL: P16, O33, D63, H41, Q57."
