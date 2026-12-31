@@ -8,9 +8,9 @@
 > **著者 / Author**：苏小平（Xiaoping Su） · **发布日期 / Date**：2026-12-31 · **开放许可 / License**：CC BY 4.0 International
 
 
-> 🌐 **在线阅读与谷歌学术索引镜像（Live Open-Access Mirrors）**：
-> - **旗舰学术论文版（11 页）**：[在线阅读 HTML](https://xp.voingg.com/sovereign-commonism/paper.html) · [GitHub Pages 镜像](https://petdancetv.github.io/sovereign-commonism/paper.html) · [下载 PDF](paper/公地主权主义_学术论文版.pdf)
-> - **完整学术专著版（111 页）**：[在线交互电子书](https://xp.voingg.com/sovereign-commonism/index.html) · [GitHub Pages 镜像](https://petdancetv.github.io/sovereign-commonism/) · [下载 PDF](ebook/公地主权主义_学术电子书专著版.pdf)
+> **专著 DOI**　[10.5281/zenodo.25834148](https://doi.org/10.5281/zenodo.25834148) · [Google 学术个人主页](https://scholar.google.com/citations?user=54pOdZQAAAAJ)
+> - **专著（111 页）**　[在线阅读](https://xp.voingg.com/sovereign-commonism/index.html) · [下载 PDF](ebook/公地主权主义_学术电子书专著版.pdf)
+> - **工作论文（11 页）**　[在线阅读](https://xp.voingg.com/sovereign-commonism/paper.html) · [下载 PDF](paper/公地主权主义_学术论文版.pdf)
 
 ---
 
